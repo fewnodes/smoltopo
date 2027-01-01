@@ -1,0 +1,14 @@
+# secrets
+.env
+*.key
+*.pem
+
+# build output
+/build/
+/dist/
+/target/
+
+# editors
+.idea/
+.vscode/
+*.swp
