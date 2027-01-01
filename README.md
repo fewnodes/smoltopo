@@ -1,32 +1,33 @@
-<img src="logo.png" alt="smoltopo logo" width="128">
+<img src="logo.png" alt="SmolTopo logo" width="128">
 
-# smoltopo
+# SmolTopo
 
-**"Why can't I ping it?"** It's DNS. But now you can prove it.
+SmolTopo is a modelling program for networks. Imagine your network as a system of pipes. If you pour water in at one
+end, it flows everywhere where the valves are open. SmolTopo does the same with your network, and shows you which valve
+is closed.
 
-smoltopo is a static network modeller. You draw the network, it tells you what can reach what, and which rule
-stops the rest.
+It's not a simulator, so it doesn't send packets or emulate devices. It only calculates from the model what can reach
+what.
 
-Think of water in pipes. Pour some in at one end, see where it comes out. If it doesn't come out, somebody
-closed a valve, and smoltopo tells you which one. It was probably you, on a Friday.
+## Current state
 
-## Does it work?
+The project is in the planning state, therefore there are no binaries or working builds yet.
 
-No. This is a plan with a logo. The logo is done.
+> Important! This is a test-only project. Please don't use it in production, because it's not tested enough.
 
-## The plan
+## Planned features
 
-- **Any device, any port.** Not just the brand you got certified in.
-- **Reachability with an explanation:** not only "no", but "no, because of this rule".
-- **Desktop, web, command line and MCP**, so your AI can draw the network too, and you can argue with it.
-- **Its own readable file format.** Everything else (mermaid, for example) is an import/export module.
+- Devices from any vendor, with any kind of ports
+- If something can't be reached, it shows which rule or setting blocks it
+- Desktop, web and command line version, and an MCP server, so AI tools can use it too
+- Its own text-based file format, and import / export modules for others, like Mermaid
 
-## What it won't be
+## Contributing
 
-A simulator. No packets were harmed, because there are no packets.
+If you find a bug or have an idea, feel free to open an issue.
 
 ## License
 
-GPL-3.0-only, see [LICENSE](LICENSE). No warranty, not even a smol one.
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0-only), see [LICENSE](LICENSE).
 
-Part of [FewNodes](https://github.com/fewnodes): tools for smol on-prem systems.
+It's part of [FewNodes](https://github.com/fewnodes), a few tools for small clusters.
